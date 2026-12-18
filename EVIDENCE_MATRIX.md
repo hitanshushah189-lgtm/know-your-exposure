@@ -1,5 +1,6 @@
 # Evidence matrix (verified 18 December 2026)
 
+## This is a initial version of this , more refinements are still in progress and will be lead out soon 
 Every claim in the guide and tools must have a row here. **Status** says exactly what was checked and what is still open.
 
 | # | Claim | Source | Date | What it means for a user | Status |
@@ -19,9 +20,4 @@ Every claim in the guide and tools must have a row here. **Status** says exactly
 | 13 | National Cyber Crime Reporting Portal (cybercrime.gov.in), run by the Ministry of Home Affairs through I4C; helpline 1930 for financial fraud; portal registration needs an OTP on an Indian mobile number; anonymous reporting is offered only for some categories | MHA / I4C portal; government and press explainers | Current | Where to report fraud and impersonation | Portal and 1930 confirmed working by the applicant on 18 Dec 2026. Some reports say 1930 can be hard to connect; also mention the portal and local police |
 | 14 | I4C warned that WhatsApp Web sessions left logged in on office or shared computers can be misused | I4C advisory (reported by India.com and CSR Journal) | Nov 2026 | Log out of shared computers | Reported in the press. **Find the primary I4C notice or cite as reported** |
 
-## Still to do before publishing the guide
 
-- Open the CERT-In and I4C primary pages and cite them directly.
-- Check India Code for the exact text of IT Act ss.66C, 66D and 66E.
-- Find Access Now's helpline guidance and decide how to cite it.
-- Decide whether to keep Google "Results about you" (check availability in India) and the Internet Archive removal route; remove any step that cannot be verified.
