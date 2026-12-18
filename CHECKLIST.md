@@ -54,9 +54,4 @@ The page builds search links from details you type. **You run every search yours
 
 **Data protection rights (information only):** India's Digital Personal Data Protection Rules, 2025 were notified in November 2025. The rights to access, correct and erase personal data become enforceable from mid-May 2027 (sources give 13 or 14 May; confirm in the official gazette). Until then, rely on platform tools and removal requests. Once the rules apply, companies must also publish how to exercise your rights and answer grievances within 90 days (Rule 14), and tell you about breaches (Rule 7). This is not legal advice.
 
-## Do-Not list for this file
 
-- Do not add any check that sends user input to a server or to a service with an API key.
-- Do not add a check that scrapes, automates searches or combines results.
-- Do not add political cases, parties or named individuals.
-- Do not add tools or sites you have not tested for free use.
